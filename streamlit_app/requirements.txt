@@ -1,0 +1,8 @@
+streamlit 
+pandas 
+bokeh
+numpy
+matplotlib
+seaborn
+pathlib
+plotly
